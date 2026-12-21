@@ -11,7 +11,7 @@ Originally developed as my A-Level Computer Science NEA project.
 The UI:
 <img width="940" height="547" alt="image" src="https://github.com/user-attachments/assets/8471cf1e-032d-4df9-b894-071896258b2a" />
 
-Video Showcase:
+## Video Showcase:
 https://youtu.be/iEUAVxH8n0E
 
 ## Features
